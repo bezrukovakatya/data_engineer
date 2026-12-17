@@ -8,3 +8,10 @@ test4git
 
 
 fffff
+
+
+эта запись сделана на ветке  chernova/branch1
+
+
+
+
