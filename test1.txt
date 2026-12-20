@@ -12,6 +12,10 @@ fffff
 
 
 эта запись сделана на ветке  chernova/branch1
+a = int(input())
+print(34%a)
+
+
 
 
 
